@@ -79,7 +79,7 @@
 
     <footer>
         <p>본 페이지는 잠실셔츠룸의 공식 인증을 받은 안내 센터입니다.</p>
-        <p>&copy; 2026 Jamsil Shirtroom. All rights reserved.</p>
+        <p>&copy; 2027 Jamsil Shirtroom. All rights reserved.</p>
     </footer>
 </div>
 
